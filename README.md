@@ -12,3 +12,7 @@ This Tableau dashboard analyzes healthcare data to understand patient admissions
 - Disease-wise patient distribution
 - Hospital-wise performance
 - Treatment cost analysis
+## Live Dashboard
+https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareDashboard?publish=yes
+## Live Story
+https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareDashboard?publish=yes
