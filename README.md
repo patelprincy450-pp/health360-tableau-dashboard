@@ -15,4 +15,4 @@ This Tableau dashboard analyzes healthcare data to understand patient admissions
 ## Live Dashboard
 https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareDashboard?publish=yes
 ## Live Story
-https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareDashboard?publish=yes
+https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareStory?publish=yes
