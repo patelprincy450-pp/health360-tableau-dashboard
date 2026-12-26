@@ -1,5 +1,5 @@
-# 🏥 Smart Healthcare & Risk Factor Analysis Dashboard
-
+# Health360: Comprehensive Healthcare Risk & Disease Analysis
+![Tableau](https://img.shields.io/badge/Tableau-Public-blue) ![Excel](https://img.shields.io/badge/Microsoft-Excel-green) ![Healthcare](https://img.shields.io/badge/Domain-Healthcare-red) ![Records](https://img.shields.io/badge/Records-5000-orange)
 An interactive Tableau dashboard analyzing *5,000 patient records* to understand how lifestyle and health factors like BMI, blood pressure, cholesterol, smoking, alcohol, and exercise level are related to *Diabetes, Heart Disease, and Stroke*.
 
 ## 🔗 Live Interactive Demo
@@ -53,3 +53,13 @@ Age and BMI are the strongest risk factors for heart disease. Heart disease rate
 ## 👩‍💻 Author
 
 *Princy Patel*
+## Repository Structure
+- README.md
+- Smart Healthcare Dashboard.pdf
+- Smart Healthcare and Risk Factor Analysis.twb
+- app.py
+- smart_healthcare_dataset.csv
+
+Aspiring Data Analyst | Tableau | Excel | Healthcare Analytics
+
+⭐ If you found this project useful, please consider giving it a star.
