@@ -50,15 +50,16 @@ The dataset contains 5,000 patient records with fields including Age Group, Gend
 
 Age and BMI are the strongest risk factors for heart disease. Heart disease rate rises from 20.5% in Underweight patients to 40.0% in Obese patients, and reaches 99.6% in patients aged 60+ who are Obese. Patients with Diabetes show a much higher heart disease rate (83.6%) than patients without Diabetes (1.2%). Blood Pressure and Cholesterol remain almost the same across all age groups.
 
-## 👩‍💻 Author
-
-*Princy Patel*
 ## Repository Structure
 - README.md
 - Smart Healthcare Dashboard.pdf
 - Smart Healthcare and Risk Factor Analysis.twb
 - app.py
 - smart_healthcare_dataset.csv
+
+## 👩‍💻 Author
+
+*Princy Patel*
 
 Aspiring Data Analyst | Tableau | Excel | Healthcare Analytics
 
