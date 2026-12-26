@@ -4,8 +4,10 @@ An interactive Tableau dashboard analyzing *5,000 patient records* to understand
 
 ## 🔗 Live Interactive Demo
 
-- *Dashboard:* https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareDashboard
-- *Story:* https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareStory
+- *Dashboard:*
+https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareandRiskFactorAnalysis/SmartHealthcareDashboard
+- *Story:*
+- https://public.tableau.com/app/profile/princy.patel7563/viz/SmartHealthcareStory/SmartHealthcareStory
 
 ## 📊 Executive KPIs & Highlights
 
@@ -61,6 +63,3 @@ Age and BMI are the strongest risk factors for heart disease. Heart disease rate
 
 *Princy Patel*
 
-Aspiring Data Analyst | Tableau | Excel | Healthcare Analytics
-
-⭐ If you found this project useful, please consider giving it a star.
